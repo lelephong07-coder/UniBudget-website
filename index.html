@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#145C46">
+  <meta name="description" content="UniBudget — an AI-powered budgeting app designed for students. Download the Android app, read the quick start guide, watch the demo and share your feedback.">
+  <meta property="og:title" content="UniBudget | From university to universal">
+  <meta property="og:description" content="Explore UniBudget: download, learn, watch and share feedback.">
+  <title>UniBudget — From university to universal</title>
+  <link rel="icon" href="./assets/symbol.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav wrap">
+    <a class="brand" href="#top" aria-label="UniBudget home"><img src="./assets/logo.png" alt="UniBudget" width="1280" height="256"></a>
+    <nav aria-label="Main navigation"><a href="#download">Get the app</a><a href="#demo">Demo</a><a href="#feedback">Feedback</a></nav>
+    <span class="edition">Competition edition</span>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-content">
+      <div class="eyebrow"><span class="dot"></span> YOUR EVERYDAY MONEY COMPANION</div>
+      <img class="hero-logo" src="./assets/logo.png" alt="UniBudget" width="1280" height="256">
+      <h1 id="hero-title">From university<br class="mobile-break"> to <em>universal.</em></h1>
+      <p>Understand your spending, plan for what matters, and make more informed decisions with your AI-powered budgeting companion.</p>
+      <div class="hero-tags" aria-label="Key features"><span>Track spending</span><span>Plan ahead</span><span>AI Copilot</span></div>
+    </div>
+    <svg class="hero-decoration" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="70"/></svg>
+  </section>
+  <section class="resources" aria-labelledby="resources-title">
+    <div class="section-heading"><div><p class="eyebrow">EXPLORE UNIBUDGET</p><h2 id="resources-title">Everything in one place.</h2></div><p>Get started, see the app in action,<br class="desktop-break"> and tell us what you think.</p></div>
+    <div class="cards">
+      <article class="card download-card" id="download" aria-labelledby="download-title">
+        <div class="card-heading"><div class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></div><span class="index">01 / GET STARTED</span></div>
+        <h3 id="download-title">Download the app</h3><p class="description">Take UniBudget for a spin on your Android device.</p>
+        <div class="apk-file"><div class="file-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div><div><strong>UniBudget.apk</strong><small>Android 7.0+ · 89.4 MB</small><small>Version 1.0.0 · Build 16</small></div></div>
+        <a class="button primary" href="./downloads/UniBudget.apk" download="UniBudget.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK<span class="arrow">↗</span></a>
+        <div class="guide"><div><strong>How to use UniBudget</strong><p>Quick start guide · PDF · 9 pages</p></div><a class="button outline" href="./downloads/UniBudget_Quick_Start_Guide.pdf" target="_blank" rel="noopener">Read guide <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="card" id="demo" aria-labelledby="demo-title">
+        <div class="card-heading"><div class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg></div><span class="index">02 / WATCH</span></div>
+        <h3 id="demo-title">Product demo</h3><p class="description">See the budgeting experience and AI features in action.</p>
+        <div class="video-stage" id="video-stage"><div class="video-placeholder"><div class="play-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg></div><strong>Demo video</strong><small>Coming soon</small></div></div>
+        <div class="video-footer" id="video-footer"><span>Product walkthrough</span><span class="pending">Not uploaded yet</span></div>
+        <p class="note">Discover how to record expenses, review AI suggestions, manage plans and explore your finances.</p>
+      </article>
+      <article class="card" id="feedback" aria-labelledby="feedback-title">
+        <div class="card-heading"><div class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v13H9l-5 4V4Z"/><path d="M8 8h8m-8 4h6"/></svg></div><span class="index">03 / SHARE</span></div>
+        <h3 id="feedback-title">User feedback</h3><p class="description">Help us improve UniBudget with your honest experience.</p>
+        <div class="feedback-stage" id="feedback-stage"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="13"/><path d="M19 43V33m13 10V22m13 21V28"/><path d="M15 47h34"/></svg><div><strong>Feedback insights</strong><small>Real results will be added here.</small></div></div>
+        <a class="button outline feedback-button" id="feedback-link" aria-disabled="true" tabindex="-1">Feedback form coming soon<span class="arrow">↗</span></a>
+        <p class="note">Please share bugs or suggestions without including passwords, financial records or personal information.</p>
+      </article>
+    </div>
+  </section>
+  <section class="safety-note" aria-label="Installation and AI guidance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>Built for learning and budgeting.</strong><p>Android only. If your device blocks installation, keep Play Protect enabled and contact the project team. Review AI suggestions before saving transactions. UniBudget is not a bank or payment service.</p></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><div><img src="./assets/logo.png" alt="UniBudget" width="1280" height="256"><p>From university to universal.</p></div><span>© 2026 UniBudget Team · Competition project</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
