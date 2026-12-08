@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,9 +9,10 @@
   <meta property="og:description" content="Explore UniBudget: download, learn, watch and share feedback.">
   <title>UniBudget — From university to universal</title>
   <link rel="icon" href="./assets/symbol.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./config.js?v=17"></script>
-  <script defer src="./site.js?v=17"></script>
+  <link rel="stylesheet" href="./styles.css?v=feedback1">
+  <script defer src="./config.js?v=feedback1"></script>
+  <script defer src="./site.js?v=feedback1"></script>
+  
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -54,7 +54,10 @@
       <article class="card" id="feedback" aria-labelledby="feedback-title">
         <div class="card-heading"><div class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v13H9l-5 4V4Z"/><path d="M8 8h8m-8 4h6"/></svg></div><span class="index">03 / SHARE</span></div>
         <h3 id="feedback-title">User feedback</h3><p class="description">Help us improve UniBudget with your honest experience.</p>
-        <div class="feedback-stage" id="feedback-stage"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" rx="13"/><path d="M19 43V33m13 10V22m13 21V28"/><path d="M15 47h34"/></svg><div><strong>Feedback insights</strong><small>Real results will be added here.</small></div></div>
+        <div class="feedback-stage insights-gallery" id="feedback-stage" aria-label="Feedback evidence">
+<button type="button" class="evidence-card" data-evidence="insights" aria-haspopup="dialog"><img alt="" src="./media/feedback-summary.png"><span class="evidence-copy"><strong>Early User Insights</strong><small>5 responses · Survey results</small></span><span class="evidence-arrow" aria-hidden="true">↗</span></button>
+<button type="button" class="evidence-card" data-evidence="screenshots" aria-haspopup="dialog"><img alt="" src="./media/user-testing.png"><span class="evidence-copy"><strong>Real User Testing</strong><small>4 screenshots · App in use</small></span><span class="evidence-arrow" aria-hidden="true">↗</span></button>
+</div>
         <a class="button outline feedback-button" id="feedback-link" aria-disabled="true" tabindex="-1">Feedback form coming soon<span class="arrow">↗</span></a>
         <p class="note">Please share bugs or suggestions without including passwords, financial records or personal information.</p>
       </article>
@@ -63,5 +66,8 @@
   <section class="safety-note" aria-label="Installation and AI guidance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>Built for learning and budgeting.</strong><p>Android only. If your device blocks installation, keep Play Protect enabled and contact the project team. Review AI suggestions before saving transactions. UniBudget is not a bank or payment service.</p></div></section>
 </main>
 <footer class="site-footer"><div class="wrap footer-inner"><div><img src="./assets/logo.png" alt="UniBudget" width="1280" height="256"><p>From university to universal.</p></div><span>© 2026 UniBudget Team · Competition project</span><a href="#top">Back to top ↑</a></div></footer>
+<dialog class="evidence-dialog" id="evidence-dialog" aria-labelledby="evidence-title"><div class="evidence-top"><div><h2 id="evidence-title"></h2><p id="evidence-description"></p></div><div class="evidence-actions"><button type="button" id="evidence-zoom" aria-pressed="false">Zoom in</button><button class="close-evidence" type="button" id="evidence-close" aria-label="Close image">×</button></div></div><div class="evidence-viewport" id="evidence-viewport"><img id="evidence-image" alt=""></div></dialog>
+
+
 </body>
 </html>
